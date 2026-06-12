@@ -1,0 +1,1374 @@
+<!DOCTYPE html>
+<html lang="ms" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pakar Bushing, Absorber, Drive Shaft & Skim Disc Di Kuala Lumpur | MHA Autoworks</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            600: '#0284c7', // Primary Blue
+                            700: '#0369a1',
+                            900: '#0c4a6e',
+                        },
+                        workshop: {
+                            dark: '#0f172a', // Deep slate for premium look
+                            card: '#1e293b',
+                            accent: '#f59e0b', // Amber highlight for warning/attention points
+                            whatsapp: '#25D366'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .custom-shadow {
+            box-shadow: 0 10px 30px -10px rgba(2, 132, 199, 0.15);
+        }
+        /* Smooth transitions for active classes */
+        .estimator-card {
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        /* Custom Accordion Animations */
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out, padding 0.3s ease;
+        }
+        .accordion-content.active {
+            max-height: 2000px; /* Large enough to fit any of our lists */
+            transition: max-height 0.5s ease-in;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased overflow-x-hidden pb-20 md:pb-0">
+
+    <script>
+        // Konfigurasi Bengkel - Diperbaharui dengan nama rasmi dan alamat Setapak
+        const workshopInfo = {
+            name: "MHA AUTOWORKS AND SERVICES SDN BHD",
+            address: "340, Jalan Ayer Panas, Setapak, 53100 Wilayah Persekutuan Kuala Lumpur",
+            phone: "60194103062", // Nombor baru dikemas kini
+            googleMapsUrl: "https://maps.google.com/?q=MHA+AUTOWORKS+AND+SERVICES+SDN+BHD+340+Jalan+Ayer+Panas+Setapak+53100+Kuala+Lumpur",
+            wazeUrl: "https://waze.com/ul?q=340+Jalan+Ayer+Panas+Setapak+53100+Kuala+Lumpur"
+        };
+    </script>
+
+    <!-- Top Contact Bar -->
+    <div class="bg-workshop-dark text-white text-xs py-2 px-4">
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-2">
+                <span class="inline-block w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+                <span>Waktu Operasi: Isnin - Sabtu (9:00 Pagi - 6:00 Petang)</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="tel:+60194103062" class="hover:text-brand-100 transition duration-150 flex items-center gap-1">
+                    <i class="fa-solid fa-phone text-xs"></i> Hubungi Kami (019-410 3062)
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="bg-white border-b border-slate-100 sticky top-0 z-40 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <!-- Automotive Gear/Suspension Stylized SVG Logo -->
+                <div class="bg-brand-600 text-white p-2.5 rounded-xl shadow-md">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 6V4m0 2a2 2 0 100 3m0-3a2 2 0 110 3m-3.75 6h7.5m-7.5 3h7.5M12 9v12m-6-3V12m0 6a2 2 0 100 3m0-3a2 2 0 110 3m0-3v-6a2 2 0 012-2h8a2 2 0 012 2v6m0 0V12m0 6a2 2 0 100 3m0-3a2 2 0 110 3"></path>
+                    </svg>
+                </div>
+                <div>
+                    <span class="font-extrabold text-xl tracking-tight text-slate-900 block leading-none">MHA AUTOWORKS</span>
+                    <span class="text-[10px] uppercase tracking-wider font-semibold text-brand-600">Pakar Undercarriage KL</span>
+                </div>
+            </div>
+            <div class="hidden md:flex items-center gap-6">
+                <a href="#kenapa-kami" class="text-sm font-medium text-slate-600 hover:text-brand-600 transition">Kenapa Kami</a>
+                <a href="#servis-kami" class="text-sm font-medium text-slate-600 hover:text-brand-600 transition">Penyelesaian</a>
+                <a href="#anggaran-harga" class="text-sm font-medium text-slate-600 hover:text-brand-600 transition font-bold text-brand-600">Kira Kos & Harga</a>
+                <a href="#lokasi" class="text-sm font-medium text-slate-600 hover:text-brand-600 transition">Lokasi</a>
+            </div>
+            <div>
+                <a href="#borang-temujanji" class="hidden sm:inline-flex items-center gap-2 bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm px-5 py-2.5 rounded-xl shadow-md transition-all">
+                    <span>Pemeriksaan RM20</span>
+                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="relative bg-slate-900 overflow-hidden py-16 lg:py-24 text-white">
+        <!-- Abstract Tech Background Elements -->
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-0 left-0 right-0 h-full bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-sky-400 via-slate-900 to-slate-900"></div>
+            <div class="absolute inset-y-0 right-0 w-1/2 bg-[linear-gradient(to_right,rgba(15,23,42,0)_0%,rgba(15,23,42,1)_100%)]"></div>
+        </div>
+
+        <div class="max-w-6xl mx-auto px-4 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7 space-y-6">
+                <!-- Badge -->
+                <div class="inline-flex items-center gap-2 bg-brand-900/80 border border-brand-700 text-brand-100 rounded-full px-4 py-1.5 text-xs font-semibold">
+                    <i class="fa-solid fa-circle-check text-brand-600"></i>
+                    <span>Sistem Suspension & Undercarriage Kereta Anda</span>
+                </div>
+
+                <!-- Exact Headline Required -->
+                <h1 class="text-3xl md:text-4xl lg:text-5xl font-black tracking-tight text-white leading-tight">
+                    Pakar Bushing, Absorber, Drive Shaft & Skim Disc Di Kuala Lumpur
+                </h1>
+
+                <!-- Subheadline Focused on Pain Points & Solution -->
+                <p class="text-base md:text-lg text-slate-300 leading-relaxed">
+                    Adakah pemanduan terganggu dengan <strong class="text-white border-b border-orange-400">bunyi ketukan</strong> yang menjengkelkan, <strong class="text-white border-b border-orange-400">steering tidak stabil (membuang)</strong>, <strong class="text-white border-b border-orange-400">tayar makan sebelah</strong>, <strong class="text-white border-b border-orange-400">kereta terasa melayang</strong> pada kelajuan tinggi, atau <strong class="text-white border-b border-orange-400">gegaran ketika membrek</strong>? 
+                </p>
+                
+                <p class="text-sm md:text-base text-slate-300">
+                    Selesaikan masalah tersebut dengan bijak. Selamatkan bajet anda melalui pemeriksaan awal yang jelas dan teliti untuk mengenal pasti kerosakan sebenar sebelum menukar apa-apa komponen.
+                </p>
+
+                <!-- Value Highlights (Initial Examination Highlighted) -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 py-2 border-t border-slate-800 border-b">
+                    <div class="flex items-start gap-2">
+                        <span class="text-orange-400 text-base mt-0.5">🛠️</span>
+                        <div>
+                            <h4 class="font-bold text-white text-sm">Pemeriksaan Awal RM20</h4>
+                            <p class="text-xs text-slate-400">Menyiasat punca sebenar kerosakan, tiada tekaan melulu.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-2">
+                        <span class="text-green-400 text-base mt-0.5">💰</span>
+                        <div>
+                            <h4 class="font-bold text-white text-sm">Sebut Harga Sebelum Bermula</h4>
+                            <p class="text-xs text-slate-400">Anda buat keputusan sendiri selepas memahami anggaran harga.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Action CTAs -->
+                <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                    <a href="#borang-temujanji" class="inline-flex items-center justify-center gap-3 bg-brand-600 hover:bg-brand-700 text-white font-bold text-base px-8 py-4 rounded-xl shadow-lg hover:shadow-brand-600/20 transform hover:-translate-y-0.5 transition-all text-center">
+                        <i class="fa-solid fa-calendar-check text-lg"></i>
+                        <span>Pemeriksaan Awal RM20</span>
+                    </a>
+                    <a href="#anggaran-harga" class="inline-flex items-center justify-center gap-3 bg-slate-800 hover:bg-slate-700 text-white font-bold text-base px-8 py-4 rounded-xl border border-slate-700 transform hover:-translate-y-0.5 transition-all text-center">
+                        <i class="fa-solid fa-calculator text-lg text-slate-400"></i>
+                        <span>Semak Anggaran Kos</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Symptom Checklist Visual Element (Improves conversion by visual resonance) -->
+            <div class="lg:col-span-5 bg-workshop-card border border-slate-800 rounded-2xl p-6 shadow-2xl relative">
+                <div class="absolute top-0 right-0 bg-orange-500 text-white text-[10px] font-bold px-3 py-1 rounded-tr-2xl rounded-bl-xl uppercase tracking-wider">Simptom Utama</div>
+                <h3 class="font-bold text-lg text-white mb-4 flex items-center gap-2">
+                    <i class="fa-solid fa-triangle-exclamation text-orange-400"></i>
+                    Kereta Anda Ada Tanda Ini?
+                </h3>
+                <ul class="space-y-3">
+                    <li class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/60 border border-slate-800">
+                        <span class="bg-red-500/15 text-red-400 px-2 py-0.5 rounded text-xs font-black mt-0.5">💥</span>
+                        <div class="text-sm">
+                            <span class="font-bold text-slate-200 block">Bunyi Ketukan Kasar</span>
+                            <span class="text-xs text-slate-400">Bunyi 'kluk kluk' atau 'tok tok' ketika melalui bonggol atau jalan tidak rata.</span>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/60 border border-slate-800">
+                        <span class="bg-red-500/15 text-red-400 px-2 py-0.5 rounded text-xs font-black mt-0.5">🚗</span>
+                        <div class="text-sm">
+                            <span class="font-bold text-slate-200 block">Steering Tidak Stabil & Melayang</span>
+                            <span class="text-xs text-slate-400">Kereta terasa 'membuang' ke kiri/kanan atau terasa terapung di lebuh raya.</span>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-3 p-3 rounded-lg bg-slate-900/60 border border-slate-800">
+                        <span class="bg-red-500/15 text-red-400 px-2 py-0.5 rounded text-xs font-black mt-0.5">⚠️</span>
+                        <div class="text-sm">
+                            <span class="font-bold text-slate-200 block">Gegaran Semasa Membrek</span>
+                            <span class="text-xs text-slate-400">Steering atau pedal brek bergetar kuat setiap kali kelajuan diturunkan.</span>
+                        </div>
+                    </li>
+                </ul>
+                <div class="mt-4 pt-4 border-t border-slate-800 text-center">
+                    <span class="text-xs text-slate-400">Jangan tunggu kerosakan melarat menjadi lebih parah & mahal!</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kenapa-kami" class="py-16 bg-white">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Ketelusan Mutlak</span>
+                <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 mt-2">Kenapa Ramai Memilih MHA Autoworks?</h2>
+                <p class="text-slate-600 mt-3 text-sm md:text-base">
+                    Kami fokus memberikan penyelesaian yang tepat mengikut kemampuan poket anda tanpa sebarang taktik memaksa.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Benefit 1 -->
+                <div class="bg-slate-50 border border-slate-100 p-6 rounded-2xl shadow-sm hover:shadow-md transition duration-200">
+                    <div class="bg-brand-100 text-brand-700 w-12 h-12 rounded-xl flex items-center justify-center text-lg font-bold mb-4">
+                        ✅
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base mb-2">Pemeriksaan Awal RM20</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Caj RM20 membolehkan kami meluangkan masa berkualiti melakukan pemeriksaan fizikal yang teliti pada bahagian bawah kenderaan bagi mengesan punca yang tepat.
+                    </p>
+                </div>
+
+                <!-- Benefit 2 -->
+                <div class="bg-slate-50 border border-slate-100 p-6 rounded-2xl shadow-sm hover:shadow-md transition duration-200">
+                    <div class="bg-brand-100 text-brand-700 w-12 h-12 rounded-xl flex items-center justify-center text-lg font-bold mb-4">
+                        ✅
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base mb-2">Harga Jelas & Telus</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Tiada unsur kejutan atau caj tersembunyi. Kos pembaikan akan dimaklumkan secara terperinci kepada anda sebelum sebarang kerja fizikal dimulakan.
+                    </p>
+                </div>
+
+                <!-- Benefit 3 -->
+                <div class="bg-slate-50 border border-slate-100 p-6 rounded-2xl shadow-sm hover:shadow-md transition duration-200">
+                    <div class="bg-brand-100 text-brand-700 w-12 h-12 rounded-xl flex items-center justify-center text-lg font-bold mb-4">
+                        ✅
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base mb-2">Fokus Punca Sebenar</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Kami tidak akan membuang masa anda menukar komponen lain yang masih dalam keadaan baik. Matlamat utama adalah membaiki bahagian yang rosak sahaja.
+                    </p>
+                </div>
+
+                <!-- Benefit 4 -->
+                <div class="bg-slate-50 border border-slate-100 p-6 rounded-2xl shadow-sm hover:shadow-md transition duration-200">
+                    <div class="bg-brand-100 text-brand-700 w-12 h-12 rounded-xl flex items-center justify-center text-lg font-bold mb-4">
+                        ✅
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base mb-2">Tidak Menukar Komponen Baik</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Kami menghargai wang anda. Jika bushing sahaja yang pecah dan perumah lower arm masih elok, kami cadangkan penukaran bushing sahaja untuk jimatkan kos.
+                    </p>
+                </div>
+
+                <!-- Benefit 5 -->
+                <div class="bg-slate-50 border border-slate-100 p-6 rounded-2xl shadow-sm hover:shadow-md transition duration-200">
+                    <div class="bg-brand-100 text-brand-700 w-12 h-12 rounded-xl flex items-center justify-center text-lg font-bold mb-4">
+                        ✅
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base mb-2">Penerangan Yang Mudah</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Pakar mekanik kami sedia menerangkan situasi fizikal kerosakan kereta anda secara santai dan menggunakan bahasa yang mudah difahami tanpa istilah teknikal yang mengelirukan.
+                    </p>
+                </div>
+
+                <!-- Benefit 6 -->
+                <div class="bg-slate-50 border border-slate-100 p-6 rounded-2xl shadow-sm hover:shadow-md transition duration-200">
+                    <div class="bg-brand-100 text-brand-700 w-12 h-12 rounded-xl flex items-center justify-center text-lg font-bold mb-4">
+                        ✅
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base mb-2">Sistematik Mengikut Kapasiti</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Kami mementingkan kualiti kerja. Slot pemeriksaan dihadkan mengikut kapasitas bengkel supaya setiap kenderaan menerima penelitian yang sewajarnya.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servis-kami" class="py-16 bg-slate-50 border-t border-b border-slate-100">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Servis & Penyelesaian</span>
+                <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 mt-2">Fokus Pada Hasil Pemanduan Yang Anda Mahukan</h2>
+                <p class="text-slate-600 mt-3 text-sm md:text-base">
+                    Kami bukan sekadar melakukan penggantian, tetapi memastikan kualiti dan keselesaan pemanduan anda kembali ke tahap terbaik secara selamat.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service Card 1: Bushing -->
+                <div class="bg-white border border-slate-100 rounded-2xl overflow-hidden shadow-sm flex flex-col h-full hover:shadow-md transition duration-200">
+                    <div class="p-6 flex-grow">
+                        <div class="text-4xl mb-4">🔧</div>
+                        <h3 class="font-bold text-lg text-slate-900 mb-3">Tukar Bushing Khusus</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            <strong class="text-brand-700">Hasil Yang Anda Dapat:</strong> Menyelesaikan masalah dengan menukar bushing yang rosak tanpa perlu menukar keseluruhan lower arm (tertakluk kepada keadaan komponen) bagi menjimatkan kos poket anda secara drastik.
+                        </p>
+                    </div>
+                    <div class="px-6 py-4 bg-slate-50 border-t border-slate-100 text-xs text-slate-500 flex justify-between items-center">
+                        <span>Fokus: Penjimatan Kos</span>
+                        <span class="font-semibold text-brand-600">Pilihan Bijak</span>
+                    </div>
+                </div>
+
+                <!-- Service Card 2: Drive Shaft -->
+                <div class="bg-white border border-slate-100 rounded-2xl overflow-hidden shadow-sm flex flex-col h-full hover:shadow-md transition duration-200">
+                    <div class="p-6 flex-grow">
+                        <div class="text-4xl mb-4">🚗</div>
+                        <h3 class="font-bold text-lg text-slate-900 mb-3">Servis Drive Shaft</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            <strong class="text-brand-700">Hasil Yang Anda Dapat:</strong> Membantu mengurangkan bunyi geseran kasar, ketukan ketat, dan getaran yang mengganggu keselesaan ketika memandu terutamanya semasa membuat selekoh tajam.
+                        </p>
+                    </div>
+                    <div class="px-6 py-4 bg-slate-50 border-t border-slate-100 text-xs text-slate-500 flex justify-between items-center">
+                        <span>Fokus: Keselamatan Selekoh</span>
+                        <span class="font-semibold text-brand-600">Pemanduan Senyap</span>
+                    </div>
+                </div>
+
+                <!-- Service Card 3: Skim Disc -->
+                <div class="bg-white border border-slate-100 rounded-2xl overflow-hidden shadow-sm flex flex-col h-full hover:shadow-md transition duration-200">
+                    <div class="p-6 flex-grow">
+                        <div class="text-4xl mb-4">💿</div>
+                        <h3 class="font-bold text-lg text-slate-900 mb-3">Skim Disc Rotor</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            <strong class="text-brand-700">Hasil Yang Anda Dapat:</strong> Membantu mengurangkan gegaran kuat pada stereng ketika membrek pada kelajuan tinggi, memulihkan cengkam brek, dan meningkatkan keselesaan pemanduan keseluruhan.
+                        </p>
+                    </div>
+                    <div class="px-6 py-4 bg-slate-50 border-t border-slate-100 text-xs text-slate-500 flex justify-between items-center">
+                        <span>Fokus: Kestabilan Brek</span>
+                        <span class="font-semibold text-brand-600">Responsif Selaras</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="bg-slate-900 text-white rounded-3xl p-8 md:p-12 relative overflow-hidden shadow-xl">
+                <!-- Subtle graphic element -->
+                <div class="absolute right-0 bottom-0 opacity-10">
+                    <i class="fa-solid fa-wrench text-9xl -mb-10 -mr-10 text-brand-100"></i>
+                </div>
+                
+                <div class="relative z-10 max-w-2xl">
+                    <span class="text-brand-400 text-xs font-bold uppercase tracking-wider">Konsultasi Terbuka</span>
+                    <h2 class="text-2xl md:text-3xl font-bold mt-2 mb-4 text-white">Tidak Pasti Apa Punca Masalah Kereta Anda?</h2>
+                    
+                    <p class="text-slate-300 text-sm md:text-base leading-relaxed mb-6">
+                        Jangan biarkan kebimbangan menjejaskan pemanduan harian anda. Hantar simptom yang dialami oleh kereta anda terus melalui WhatsApp kami. Pihak penasihat teknikal kami sedia membantu memberikan cadangan serta penerangan awal berdasarkan maklumat awal yang diberikan tanpa sebarang komitmen.
+                    </p>
+
+                    <!-- Trust Point Grid -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+                        <div class="flex items-center gap-2.5">
+                            <span class="text-brand-400 text-base">✔</span>
+                            <span class="text-sm text-slate-200 font-medium">Pemeriksaan Awal Hanya RM20</span>
+                        </div>
+                        <div class="flex items-center gap-2.5">
+                            <span class="text-brand-400 text-base">✔</span>
+                            <span class="text-sm text-slate-200 font-medium">Tiada Paksaan Untuk Baiki</span>
+                        </div>
+                        <div class="flex items-center gap-2.5">
+                            <span class="text-brand-400 text-base">✔</span>
+                            <span class="text-sm text-slate-200 font-medium">Anggaran Kos Sebelum Bermula</span>
+                        </div>
+                        <div class="flex items-center gap-2.5">
+                            <span class="text-brand-400 text-base">✔</span>
+                            <span class="text-sm text-slate-200 font-medium">Saranan Realistik Ikut Keadaan Kenderaan</span>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap gap-4">
+                        <button onclick="sendSymptomWhatsApp()" class="inline-flex items-center gap-3 bg-workshop-whatsapp hover:bg-green-600 text-white font-bold px-6 py-3.5 rounded-xl shadow-md transition-all text-sm">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>Hantar Simptom Menerusi WhatsApp</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW MASTER COMBINED PRICING SECTION -->
+    <section id="anggaran-harga" class="py-16 bg-slate-100 border-t border-b border-slate-200 scroll-mt-10">
+        <div class="max-w-4xl mx-auto px-4">
+            
+            <!-- Section Header -->
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-600 bg-brand-100 px-3 py-1.5 rounded-full inline-block">Sistem Semakan Mudah</span>
+                <h2 class="text-3xl font-extrabold text-slate-900 mt-3 leading-tight">Anggaran Harga & Semakan Kos</h2>
+                <p class="text-slate-600 mt-3 text-sm md:text-base leading-relaxed">
+                    Semak anggaran harga servis atau kira kos pembaikan dengan mudah berdasarkan jenis kenderaan anda.
+                </p>
+            </div>
+
+            <!-- 1. QUICK PRICE CARDS (TOP ROW) -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4 mb-8">
+                <!-- Card 1 -->
+                <div class="bg-white border border-slate-200/80 p-4 rounded-2xl shadow-sm text-center flex flex-col justify-between hover:shadow-md transition">
+                    <div class="text-slate-400 text-xs font-bold uppercase tracking-wider mb-1">Pemeriksaan Awal</div>
+                    <div class="text-brand-600 text-xl font-extrabold">RM20</div>
+                    <div class="text-[10px] text-slate-400 mt-1">Pemeriksaan fizikal teliti</div>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-white border border-slate-200/80 p-4 rounded-2xl shadow-sm text-center flex flex-col justify-between hover:shadow-md transition">
+                    <div class="text-slate-400 text-xs font-bold uppercase tracking-wider mb-1">Drive Shaft</div>
+                    <div class="text-slate-900 text-lg font-extrabold">dari <span class="text-brand-600 font-extrabold">RM160</span></div>
+                    <div class="text-[10px] text-slate-400 mt-1">Pemanduan senyap selesa</div>
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-white border border-slate-200/80 p-4 rounded-2xl shadow-sm text-center flex flex-col justify-between hover:shadow-md transition">
+                    <div class="text-slate-400 text-xs font-bold uppercase tracking-wider mb-1">Lower Arm Bush</div>
+                    <div class="text-slate-900 text-lg font-extrabold">dari <span class="text-brand-600 font-extrabold">RM300</span></div>
+                    <div class="text-[10px] text-slate-400 mt-1">Selesaikan bunyi 'kluk'</div>
+                </div>
+                <!-- Card 4 -->
+                <div class="bg-white border border-slate-200/80 p-4 rounded-2xl shadow-sm text-center flex flex-col justify-between hover:shadow-md transition">
+                    <div class="text-slate-400 text-xs font-bold uppercase tracking-wider mb-1">Skim Disc</div>
+                    <div class="text-brand-600 text-xl font-extrabold">RM150–RM190</div>
+                    <div class="text-[10px] text-slate-400 mt-1">Sepasang (Depan/Belakang)</div>
+                </div>
+            </div>
+
+            <!-- 2. HIGH CONVERSION COST ESTIMATOR & DIAGNOSTIC SYSTEM -->
+            <div class="bg-white rounded-3xl border border-slate-200 shadow-md overflow-hidden p-6 md:p-8 mb-12">
+                <!-- Estimator Interface -->
+                <div class="space-y-6">
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center border-b border-slate-100 pb-4 gap-2">
+                        <div>
+                            <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+                                <span class="text-xl">🧮</span> Kiraan Kos Peranti Pintar
+                            </h3>
+                            <p class="text-xs text-slate-500">Ketahui kos dengan 2 langkah mudah di bawah.</p>
+                        </div>
+                        <span class="bg-brand-50 text-brand-700 text-[10px] font-bold px-2.5 py-1 rounded-md">DIKEMAS KINI 2026</span>
+                    </div>
+
+                    <!-- STEP 1: Vehicle Selection with Responsive Grid -->
+                    <div>
+                        <span class="block text-xs font-extrabold text-slate-400 uppercase tracking-widest mb-3">LANGKAH 1: JENIS KENDERAAN</span>
+                        <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
+                            <button onclick="selectEstimatorVehicle('proton_perodua')" id="est-btn-proton_perodua" class="estimator-btn flex items-center justify-start gap-2.5 p-3.5 rounded-xl border-2 text-left transition-all bg-white hover:border-slate-300 text-slate-700 border-slate-200 min-h-[48px]">
+                                <span class="text-lg">🚗</span>
+                                <span class="text-xs font-bold leading-tight">Proton / Perodua</span>
+                            </button>
+                            <button onclick="selectEstimatorVehicle('toyota_honda')" id="est-btn-toyota_honda" class="estimator-btn flex items-center justify-start gap-2.5 p-3.5 rounded-xl border-2 text-left transition-all bg-white hover:border-slate-300 text-slate-700 border-slate-200 min-h-[48px]">
+                                <span class="text-lg">🚗</span>
+                                <span class="text-xs font-bold leading-tight">Toyota / Honda...</span>
+                            </button>
+                            <button onclick="selectEstimatorVehicle('estima')" id="est-btn-estima" class="estimator-btn flex items-center justify-start gap-2.5 p-3.5 rounded-xl border-2 text-left transition-all bg-white hover:border-slate-300 text-slate-700 border-slate-200 min-h-[48px]">
+                                <span class="text-lg">🚐</span>
+                                <span class="text-xs font-bold leading-tight">Estima</span>
+                            </button>
+                            <button onclick="selectEstimatorVehicle('vellfire')" id="est-btn-vellfire" class="estimator-btn flex items-center justify-start gap-2.5 p-3.5 rounded-xl border-2 text-left transition-all bg-white hover:border-slate-300 text-slate-700 border-slate-200 min-h-[48px]">
+                                <span class="text-lg">🚐</span>
+                                <span class="text-xs font-bold leading-tight">Vellfire</span>
+                            </button>
+                            <button onclick="selectEstimatorVehicle('vw')" id="est-btn-vw" class="estimator-btn flex items-center justify-start gap-2.5 p-3.5 rounded-xl border-2 text-left transition-all bg-white hover:border-slate-300 text-slate-700 border-slate-200 min-h-[48px]">
+                                <span class="text-lg">🚙</span>
+                                <span class="text-xs font-bold leading-tight">Volkswagen (VW)</span>
+                            </button>
+                            <button onclick="selectEstimatorVehicle('four_by_four')" id="est-btn-four_by_four" class="estimator-btn flex items-center justify-start gap-2.5 p-3.5 rounded-xl border-2 text-left transition-all bg-white hover:border-slate-300 text-slate-700 border-slate-200 min-h-[48px]">
+                                <span class="text-lg">🚙</span>
+                                <span class="text-xs font-bold leading-tight">4x4</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- STEP 2: Service Selection Dropdown -->
+                    <div>
+                        <span class="block text-xs font-extrabold text-slate-400 uppercase tracking-widest mb-2.5">LANGKAH 2: PILIHAN SERVIS</span>
+                        <div class="relative">
+                            <select id="estimator-service-select" onchange="calculatePriceNew()" class="w-full bg-slate-50 border-2 border-slate-200 text-slate-800 rounded-xl px-4 py-3 text-sm focus:ring-4 focus:ring-brand-100 focus:border-brand-600 focus:outline-none transition font-semibold appearance-none h-[48px]">
+                                <!-- Dynamically populated via JS -->
+                            </select>
+                            <div class="absolute inset-y-0 right-4 flex items-center pointer-events-none text-slate-500">
+                                <i class="fa-solid fa-chevron-down text-xs"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- STEP 3: RESULT CARD (HIGH PREMIUM LOOK) -->
+                    <div class="bg-gradient-to-br from-slate-900 to-slate-950 text-white rounded-2xl p-6 shadow-lg relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-32 h-32 bg-brand-600/10 rounded-full blur-2xl"></div>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+                            <!-- Left Block: Dynamic Price display -->
+                            <div class="md:col-span-7 space-y-1">
+                                <span class="text-[10px] font-extrabold uppercase tracking-widest text-brand-400 block">Anggaran Anggaran Harga Kasar</span>
+                                <h4 id="new-service-title-display" class="text-base md:text-lg font-bold text-slate-200 leading-tight">Proton / Perodua — Lower Arm Bush</h4>
+                                <div class="flex items-baseline gap-1 mt-1">
+                                    <span id="new-price-display" class="text-3xl md:text-4xl font-black text-white tracking-tight">RM300 – RM360</span>
+                                </div>
+                                <p id="new-price-desc-display" class="text-xs text-slate-400 leading-relaxed pt-1">
+                                    Harga bagi setiap komponen termasuk upah pasang & press bush di bengkel kami.
+                                </p>
+                            </div>
+
+                            <!-- Right Block: Dynamic Checkmarks -->
+                            <div class="md:col-span-5 border-t border-slate-800 md:border-t-0 md:border-l md:border-slate-800 pt-4 md:pt-0 md:pl-6 space-y-2">
+                                <ul class="space-y-1.5 text-xs text-slate-300">
+                                    <li class="flex items-center gap-2">
+                                        <span class="text-green-400"><i class="fa-solid fa-circle-check text-xs"></i></span>
+                                        <span>Upah pemasangan</span>
+                                    </li>
+                                    <li class="flex items-center gap-2">
+                                        <span class="text-green-400"><i class="fa-solid fa-circle-check text-xs"></i></span>
+                                        <span>Kerja press bush (jika berkaitan)</span>
+                                    </li>
+                                    <li class="flex items-center gap-2">
+                                        <span class="text-brand-400"><i class="fa-solid fa-circle-info text-xs"></i></span>
+                                        <span>Harga anggaran kasar</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- WHATSAPP CONVERSION CTA -->
+                        <div class="mt-5 pt-5 border-t border-slate-800">
+                            <button onclick="sendEstimatorWhatsAppNew()" class="w-full inline-flex items-center justify-center gap-3 bg-workshop-whatsapp hover:bg-green-600 text-white font-bold text-sm py-4 px-6 rounded-xl shadow-md transition-all transform hover:-translate-y-0.5 min-h-[48px]">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>💬 WhatsApp Untuk Semakan Harga</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. FULL PRICING ACCORDION (BELOW ESTIMATOR) -->
+            <div class="space-y-3">
+                <div class="border-b border-slate-200 pb-3">
+                    <h3 class="text-lg font-extrabold text-slate-900">Senarai Penuh Struktur Harga</h3>
+                    <p class="text-xs text-slate-500">Klik pada kategori di bawah untuk melihat butiran harga bagi setiap komponen.</p>
+                </div>
+
+                <!-- Accordion Item 1: Proton / Perodua -->
+                <div class="bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden">
+                    <button onclick="toggleNewAccordion('acc-proton-perodua')" class="w-full px-5 py-4 flex justify-between items-center bg-slate-50/50 hover:bg-slate-50 transition text-left min-h-[48px]">
+                        <div class="flex items-center gap-2.5">
+                            <span class="text-lg">🇲🇾</span>
+                            <span class="font-bold text-sm text-slate-900">Proton / Perodua</span>
+                        </div>
+                        <span id="icon-acc-proton-perodua" class="text-slate-400 transition-transform duration-300"><i class="fa-solid fa-chevron-down"></i></span>
+                    </button>
+                    <div id="acc-proton-perodua" class="accordion-content">
+                        <div class="p-5 border-t border-slate-100 divide-y divide-slate-100">
+                            <div class="py-2.5 flex justify-between items-center text-xs md:text-sm">
+                                <span class="text-slate-600">Lower Arm Bush</span>
+                                <span class="font-extrabold text-slate-900">RM300 – RM360</span>
+                            </div>
+                            <div class="py-2.5 flex justify-between items-center text-xs md:text-sm">
+                                <span class="text-slate-600">Stabilizer Bar Bush</span>
+                                <span class="font-extrabold text-slate-900">RM140 – RM160</span>
+                            </div>
+                            <div class="py-2.5 flex justify-between items-center text-xs md:text-sm">
+                                <span class="text-slate-600">Stabilizer Link</span>
+                                <span class="font-extrabold text-slate-900">RM160 – RM180</span>
+                            </div>
+                            <div class="py-2.5 flex justify-between items-center text-xs md:text-sm">
+                                <span class="text-slate-600">Axle Bush</span>
+                                <span class="font-extrabold text-slate-900">RM400 – RM460</span>
+                            </div>
+                            <div class="py-2.5 flex justify-between items-center text-xs md:text-sm">
+                                <span class="text-slate-600">Spring Seat</span>
+                                <span class="font-extrabold text-slate-900">RM120</span>
+                            </div>
+                            <div class="py-2.5 flex justify-between items-center text-xs md:text-sm">
+                                <span class="text-slate-600">Service Drive Shaft (Sebelah)</span>
+                                <span class="font-extrabold text-slate-900">RM160 sebelah</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Accordion Item 2: Toyota/Honda/Nissan/Hyundai -->
+                <div class="bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden">
+                    <button onclick="toggleNewAccordion('acc-japanese')" class="w-full px-5 py-4 flex justify-between items-center bg-slate-50/50 hover:bg-slate-50 transition text-left min-h-[48px]">
+                        <div class="flex items-center gap-2.5">
+                            <span class="text-lg">🇯🇵</span>
+                            <span class="font-bold text-sm text-slate-900">Toyota / Honda / Nissan / Hyundai</span>
+                        </div>
+                        <span id="icon-acc-japanese" class="text-slate-400 transition-transform duration-300"><i class="fa-solid fa-chevron-down"></i></span>
+                    </button>
+                    <div id="acc-japanese" class="accordion-content">
+                        <div class="p-5 border-t border-slate-100 divide-y divide-slate-100">
+                            <div class="py-2.5 flex justify-between items-center text-xs md:text-sm">
+                                <span class="text-slate-600">Lower Arm Bush</span>
+                                <span class="font-extrabold text-slate-900">RM320 – RM380</span>
+                            </div>
+                            <div class="py-2.5 flex justify-between items-center text-xs md:text-sm">
+                                <span class="text-slate-600">Stabilizer Bar Bush</span>
+                                <span class="font-extrabold text-slate-900">RM160 – RM180</span>
+                            </div>
+                            <div class="py-2.5 flex justify-between items-center text-xs md:text-sm">
+                                <span class="text-slate-600">Stabilizer Link</span>
+                                <span class="font-extrabold text-slate-900">RM180 – RM220</span>
+                            </div>
+                            <div class="py-2.5 flex justify-between items-center text-xs md:text-sm">
+                                <span class="text-slate-600">Axle Bush</span>
+                                <span class="font-extrabold text-slate-900">RM440 – RM480</span>
+                            </div>
+                            <div class="py-2.5 flex justify-between items-center text-xs md:text-sm">
+                                <span class="text-slate-600">Spring Seat</span>
+                                <span class="font-extrabold text-slate-900">RM140</span>
+                            </div>
+                            <div class="py-2.5 flex justify-between items-center text-xs md:text-sm">
+                                <span class="text-slate-600">Service Drive Shaft (Sebelah)</span>
+                                <span class="font-extrabold text-slate-900">RM160 sebelah</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Accordion Item 3: Volkswagen -->
+                <div class="bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden">
+                    <button onclick="toggleNewAccordion('acc-vw')" class="w-full px-5 py-4 flex justify-between items-center bg-slate-50/50 hover:bg-slate-50 transition text-left min-h-[48px]">
+                        <div class="flex items-center gap-2.5">
+                            <span class="text-lg">🇩🇪</span>
+                            <span class="font-bold text-sm text-slate-900">Volkswagen (VW)</span>
+                        </div>
+                        <span id="icon-acc-vw" class="text-slate-400 transition-transform duration-300"><i class="fa-solid fa-chevron-down"></i></span>
+                    </button>
+                    <div id="acc-vw" class="accordion-content">
+                        <div class="p-5 border-t border-slate-100 divide-y divide-slate-100">
+                            <div class="py-2.5 flex justify-between items-center text-xs md:text-sm">
+                                <span class="text-slate-600">Lower Arm Bush (4 pcs)</span>
+                                <span class="font-extrabold text-slate-900">RM380</span>
+                            </div>
+                            <div class="py-2.5 flex justify-between items-center text-xs md:text-sm">
+                                <span class="text-slate-600">Stabilizer Bar Bush (2 pcs)</span>
+                                <span class="font-extrabold text-slate-900">RM280</span>
+                            </div>
+                            <div class="py-2.5 flex justify-between items-center text-xs md:text-sm">
+                                <span class="text-slate-600">Stabilizer Link (2 pcs)</span>
+                                <span class="font-extrabold text-slate-900">RM260</span>
+                            </div>
+                            <div class="py-2.5 flex justify-between items-center text-xs md:text-sm">
+                                <span class="text-slate-600">Service Absorber (Sepasang)</span>
+                                <span class="font-extrabold text-slate-900">RM240</span>
+                            </div>
+                            <div class="py-3.5 flex flex-col justify-start text-xs md:text-sm gap-0.5">
+                                <div class="flex justify-between items-center w-full">
+                                    <span class="text-slate-600 font-medium">Service Drive Shaft (Sebatang)</span>
+                                    <span class="font-extrabold text-slate-900">RM280</span>
+                                </div>
+                                <span class="text-[10px] text-orange-500 font-semibold italic">* Bahagian belakang perlu diperiksa terlebih dahulu.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Accordion Item 4: Estima -->
+                <div class="bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden">
+                    <button onclick="toggleNewAccordion('acc-estima')" class="w-full px-5 py-4 flex justify-between items-center bg-slate-50/50 hover:bg-slate-50 transition text-left min-h-[48px]">
+                        <div class="flex items-center gap-2.5">
+                            <span class="text-lg">🚐</span>
+                            <span class="font-bold text-sm text-slate-900">Estima</span>
+                        </div>
+                        <span id="icon-acc-estima" class="text-slate-400 transition-transform duration-300"><i class="fa-solid fa-chevron-down"></i></span>
+                    </button>
+                    <div id="acc-estima" class="accordion-content">
+                        <div class="p-5 border-t border-slate-100 space-y-4">
+                            <!-- Front Segment -->
+                            <div>
+                                <span class="text-[10px] font-extrabold text-brand-600 uppercase tracking-widest block mb-2">📐 BAHAGIAN DEPAN (FRONT)</span>
+                                <div class="divide-y divide-slate-100 bg-slate-50/50 rounded-xl px-4 border border-slate-200/60">
+                                    <div class="py-2.5 flex justify-between items-center text-xs">
+                                        <span class="text-slate-600">Lower Arm Bush (4 pcs)</span>
+                                        <span class="font-bold text-slate-900">RM360 – RM380</span>
+                                    </div>
+                                    <div class="py-2.5 flex justify-between items-center text-xs">
+                                        <span class="text-slate-600">Stabilizer Bar Bush (2 pcs)</span>
+                                        <span class="font-bold text-slate-900">RM160</span>
+                                    </div>
+                                    <div class="py-2.5 flex justify-between items-center text-xs">
+                                        <span class="text-slate-600">Stabilizer Link (2 pcs)</span>
+                                        <span class="font-bold text-slate-900">RM220</span>
+                                    </div>
+                                    <div class="py-2.5 flex justify-between items-center text-xs">
+                                        <span class="text-slate-600">Service Drive Shaft</span>
+                                        <span class="font-bold text-slate-900">RM330</span>
+                                    </div>
+                                    <div class="py-2.5 flex justify-between items-center text-xs">
+                                        <span class="text-slate-600">Service Absorber Depan (Sepasang)</span>
+                                        <span class="font-bold text-slate-900">RM200</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Rear Segment -->
+                            <div>
+                                <span class="text-[10px] font-extrabold text-brand-600 uppercase tracking-widest block mb-2">📐 BAHAGIAN BELAKANG (REAR)</span>
+                                <div class="divide-y divide-slate-100 bg-slate-50/50 rounded-xl px-4 border border-slate-200/60">
+                                    <div class="py-2.5 flex justify-between items-center text-xs">
+                                        <span class="text-slate-600">Rear Axle Bush (2 pcs)</span>
+                                        <span class="font-bold text-slate-900">RM540</span>
+                                    </div>
+                                    <div class="py-2.5 flex justify-between items-center text-xs">
+                                        <span class="text-slate-600">Rear Spring Seat (4 pcs)</span>
+                                        <span class="font-bold text-slate-900">RM140</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Accordion Item 5: Vellfire -->
+                <div class="bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden">
+                    <button onclick="toggleNewAccordion('acc-vellfire')" class="w-full px-5 py-4 flex justify-between items-center bg-slate-50/50 hover:bg-slate-50 transition text-left min-h-[48px]">
+                        <div class="flex items-center gap-2.5">
+                            <span class="text-lg">👑</span>
+                            <span class="font-bold text-sm text-slate-900">Vellfire</span>
+                        </div>
+                        <span id="icon-acc-vellfire" class="text-slate-400 transition-transform duration-300"><i class="fa-solid fa-chevron-down"></i></span>
+                    </button>
+                    <div id="acc-vellfire" class="accordion-content">
+                        <div class="p-5 border-t border-slate-100 space-y-4">
+                            <!-- Front Segment -->
+                            <div>
+                                <span class="text-[10px] font-extrabold text-brand-600 uppercase tracking-widest block mb-2">📐 BAHAGIAN DEPAN (FRONT)</span>
+                                <div class="divide-y divide-slate-100 bg-slate-50/50 rounded-xl px-4 border border-slate-200/60">
+                                    <div class="py-2.5 flex justify-between items-center text-xs">
+                                        <span class="text-slate-600">Lower Arm Bush (4 pcs)</span>
+                                        <span class="font-bold text-slate-900">RM380 – RM420</span>
+                                    </div>
+                                    <div class="py-2.5 flex justify-between items-center text-xs">
+                                        <span class="text-slate-600">Stabilizer Bar Bush (2 pcs)</span>
+                                        <span class="font-bold text-slate-900">RM180</span>
+                                    </div>
+                                    <div class="py-2.5 flex justify-between items-center text-xs">
+                                        <span class="text-slate-600">Stabilizer Link (2 pcs)</span>
+                                        <span class="font-bold text-slate-900">RM220</span>
+                                    </div>
+                                    <div class="py-2.5 flex justify-between items-center text-xs">
+                                        <span class="text-slate-600">Subframe Bush (Front Main - 8 pcs)</span>
+                                        <span class="font-bold text-slate-900">RM590</span>
+                                    </div>
+                                    <div class="py-2.5 flex justify-between items-center text-xs">
+                                        <span class="text-slate-600">Service Absorber Depan (Sepasang)</span>
+                                        <span class="font-bold text-slate-900">RM200</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Rear Segment -->
+                            <div>
+                                <span class="text-[10px] font-extrabold text-brand-600 uppercase tracking-widest block mb-2">📐 BAHAGIAN BELAKANG (REAR)</span>
+                                <div class="divide-y divide-slate-100 bg-slate-50/50 rounded-xl px-4 border border-slate-200/60">
+                                    <div class="py-2.5 flex justify-between items-center text-xs">
+                                        <span class="text-slate-600">Upper Arm Bush (4 pcs)</span>
+                                        <span class="font-bold text-slate-900">RM320</span>
+                                    </div>
+                                    <div class="py-2.5 flex justify-between items-center text-xs">
+                                        <span class="text-slate-600">Lower Arm Bush (2 pcs)</span>
+                                        <span class="font-bold text-slate-900">RM250</span>
+                                    </div>
+                                    <div class="py-2.5 flex justify-between items-center text-xs">
+                                        <span class="text-slate-600">Short Arm Bush (2 pcs)</span>
+                                        <span class="font-bold text-slate-900">RM250</span>
+                                    </div>
+                                    <div class="py-2.5 flex justify-between items-center text-xs">
+                                        <span class="text-slate-600">Trailing Arm Bush (2 pcs)</span>
+                                        <span class="font-bold text-slate-900">RM390</span>
+                                    </div>
+                                    <div class="py-2.5 flex justify-between items-center text-xs">
+                                        <span class="text-slate-600">Knuckle Bush (4 pcs)</span>
+                                        <span class="font-bold text-slate-900">RM380</span>
+                                    </div>
+                                    <div class="py-2.5 flex justify-between items-center text-xs">
+                                        <span class="text-slate-600">Stabilizer Bar Bush (2 pcs)</span>
+                                        <span class="font-bold text-slate-900">RM180</span>
+                                    </div>
+                                    <div class="py-2.5 flex justify-between items-center text-xs">
+                                        <span class="text-slate-600">Stabilizer Link (2 pcs)</span>
+                                        <span class="font-bold text-slate-900">RM220</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Accordion Item 6: 4x4 -->
+                <div class="bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden">
+                    <button onclick="toggleNewAccordion('acc-four-by-four')" class="w-full px-5 py-4 flex justify-between items-center bg-slate-50/50 hover:bg-slate-50 transition text-left min-h-[48px]">
+                        <div class="flex items-center gap-2.5">
+                            <span class="text-lg">🚜</span>
+                            <span class="font-bold text-sm text-slate-900">4x4</span>
+                        </div>
+                        <span id="icon-acc-four-by-four" class="text-slate-400 transition-transform duration-300"><i class="fa-solid fa-chevron-down"></i></span>
+                    </button>
+                    <div id="acc-four-by-four" class="accordion-content">
+                        <div class="p-5 border-t border-slate-100 space-y-4">
+                            <!-- Front Segment -->
+                            <div>
+                                <span class="text-[10px] font-extrabold text-brand-600 uppercase tracking-widest block mb-2">📐 BAHAGIAN DEPAN (FRONT)</span>
+                                <div class="divide-y divide-slate-100 bg-slate-50/50 rounded-xl px-4 border border-slate-200/60">
+                                    <div class="py-2.5 flex justify-between items-center text-xs">
+                                        <span class="text-slate-600">Lower Arm Bush (4 pcs)</span>
+                                        <span class="font-bold text-slate-900">RM420 – RM480</span>
+                                    </div>
+                                    <div class="py-2.5 flex justify-between items-center text-xs">
+                                        <span class="text-slate-600">Upper Arm Bush (4 pcs)</span>
+                                        <span class="font-bold text-slate-900">RM320 – RM360</span>
+                                    </div>
+                                    <div class="py-2.5 flex justify-between items-center text-xs">
+                                        <span class="text-slate-600">Stabilizer Bar Bush (2 pcs)</span>
+                                        <span class="font-bold text-slate-900">RM160</span>
+                                    </div>
+                                    <div class="py-2.5 flex justify-between items-center text-xs">
+                                        <span class="text-slate-600">Stabilizer Link (2 pcs)</span>
+                                        <span class="font-bold text-slate-900">RM220</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Rear Segment -->
+                            <div>
+                                <span class="text-[10px] font-extrabold text-brand-600 uppercase tracking-widest block mb-2">📐 BAHAGIAN BELAKANG (REAR)</span>
+                                <div class="divide-y divide-slate-100 bg-slate-50/50 rounded-xl px-4 border border-slate-200/60">
+                                    <div class="py-2.5 flex justify-between items-center text-xs">
+                                        <span class="text-slate-600">Spring Leaf Bush (10 pcs)</span>
+                                        <span class="font-bold text-slate-900">RM400 – RM460</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Accordion Item 7: Skim Disc (All Models) -->
+                <div class="bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden">
+                    <button onclick="toggleNewAccordion('acc-skim-disc-full')" class="w-full px-5 py-4 flex justify-between items-center bg-slate-50/50 hover:bg-slate-50 transition text-left min-h-[48px]">
+                        <div class="flex items-center gap-2.5">
+                            <span class="text-lg">💿</span>
+                            <span class="font-bold text-sm text-slate-900">Skim Disc (Semua Model)</span>
+                        </div>
+                        <span id="icon-acc-skim-disc-full" class="text-slate-400 transition-transform duration-300"><i class="fa-solid fa-chevron-down"></i></span>
+                    </button>
+                    <div id="acc-skim-disc-full" class="accordion-content">
+                        <div class="p-5 border-t border-slate-100 divide-y divide-slate-100">
+                            <div class="py-2.5 flex justify-between items-center text-xs md:text-sm">
+                                <div>
+                                    <span class="font-bold text-slate-800 block">Skim Disc Rotor (Sepasang)</span>
+                                    <span class="text-[11px] text-slate-400">Harga mengikut saiz cakera model kenderaan</span>
+                                </div>
+                                <span class="font-extrabold text-slate-900">RM150 – RM190</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TRUST NOTICE BLOCK -->
+            <div class="mt-8 bg-amber-50/70 border border-amber-200 rounded-2xl p-5 flex items-start gap-3.5">
+                <span class="text-xl mt-0.5">🛠️</span>
+                <div class="text-xs md:text-sm text-slate-700 leading-relaxed space-y-1">
+                    <p class="font-bold text-slate-900">Semua harga termasuk upah pemasangan dan kerja press bush jika berkaitan.</p>
+                    <p>Harga sebenar bergantung kepada pemeriksaan fizikal kenderaan.</p>
+                    <p>Pemeriksaan awal RM20 diperlukan sebelum cadangan pembaikan penuh diberikan.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="py-16 bg-white">
+        <div class="max-w-5xl mx-auto px-4">
+            <!-- Specific Social Proof Headlines Requested -->
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Maklum Balas Pelanggan</span>
+                <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 mt-2">
+                    Ramai Pelanggan Memilih Kami Untuk Masalah Suspension & Undercarriage
+                </h2>
+                <p class="text-slate-600 mt-3 text-sm md:text-base">
+                    Sebahagian besar pemilik kenderaan di sekitar Kuala Lumpur mengunjungi bengkel kami selepas mengalami isu bunyi tidak selesa dan ketidakstabilan pemanduan.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Testimonial 1 -->
+                <div class="bg-white border border-slate-100 p-6 rounded-2xl shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-amber-400 mb-3 text-sm">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-sm text-slate-700 italic leading-relaxed mb-4">
+                            "Sangat berpuas hati. Sebelum ni kereta Perodua Alza saya ada <strong class="text-slate-900 bg-amber-100 px-1 rounded">bunyi ketukan kasar</strong> yang sangat kuat setiap kali lalu bumper jalan. Ingatkan kena tukar seluruh arm, tapi mekanik cadangkan tukar bushing sahaja. Sangat jimat kos!"
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100">
+                        <span class="font-bold text-sm text-slate-900 block">Encik Azrul Nizam</span>
+                        <span class="text-xs text-slate-400">Pemilik Perodua Alza (Bunyi Suspension)</span>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-white border border-slate-100 p-6 rounded-2xl shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-amber-400 mb-3 text-sm">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-sm text-slate-700 italic leading-relaxed mb-4">
+                            "Kereta rasa <strong class="text-slate-900 bg-amber-100 px-1 rounded">membuang dan steering tidak stabil</strong> bila memandu atas highway. Buat pemeriksaan RM20 di sini dan terus nampak bushing stabilizer link yang dah pecah. Mereka tunjuk fizikal dan terangkan elok sebelum repair."
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100">
+                        <span class="font-bold text-sm text-slate-900 block">Puan Sarah Kamal</span>
+                        <span class="text-xs text-slate-400">Pemilik Toyota Vios (Steering Membuang)</span>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-white border border-slate-100 p-6 rounded-2xl shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-amber-400 mb-3 text-sm">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-sm text-slate-700 italic leading-relaxed mb-4">
+                            "Setiap kali brek masa kelajuan tinggi, steering akan bergegar kuat. Masuk MHA Autoworks mereka lakukan skim disc rotor sepasang. Selesai masalah <strong class="text-slate-900 bg-amber-100 px-1 rounded">gegaran ketika membrek</strong>. Penerangan pun jujur!"
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100">
+                        <span class="font-bold text-sm text-slate-900 block">Abang Khairul</span>
+                        <span class="text-xs text-slate-400">Pemilik Proton Saga (Gegaran Brek & Skim Disc)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="lokasi" class="py-16 bg-white border-t border-slate-100">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <!-- Location Info -->
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Alamat & Navigasi</span>
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900">Lokasi Bengkel Kami</h2>
+                    <p class="text-slate-600 text-sm md:text-base leading-relaxed">
+                        MHA Autoworks terletak di kawasan yang sangat strategik dan mudah diakses dari pelbagai arah sekitar Kuala Lumpur. Anda boleh cari terus melalui aplikasi Google Maps atau Waze.
+                    </p>
+
+                    <div class="space-y-4 pt-2">
+                        <div class="flex items-start gap-3">
+                            <div class="text-brand-600 mt-1"><i class="fa-solid fa-map-location-dot text-lg"></i></div>
+                            <div>
+                                <h4 class="font-bold text-sm text-slate-900">Nama & Alamat Bengkel:</h4>
+                                <p id="ws-address" class="text-sm text-slate-600 mt-0.5">MHA Autoworks</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3">
+                            <div class="text-brand-600 mt-1"><i class="fa-solid fa-phone-volume text-lg"></i></div>
+                            <div>
+                                <h4 class="font-bold text-sm text-slate-900">Hubungi Kami:</h4>
+                                <p id="ws-phone" class="text-sm text-slate-600 mt-0.5">019-410 3062 / +60194103062</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3">
+                            <div class="text-brand-600 mt-1"><i class="fa-solid fa-clock text-lg"></i></div>
+                            <div>
+                                <h4 class="font-bold text-sm text-slate-900">Waktu Operasi:</h4>
+                                <p class="text-sm text-slate-600 mt-0.5">Isnin – Sabtu: 9:00 AM – 6:00 PM</p>
+                                <p class="text-xs text-slate-400">(Tutup pada hari Ahad & Kelepasan Am)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Navigation Action Buttons (Section 16) -->
+                    <div class="flex flex-wrap gap-4 pt-4">
+                        <a id="btn-gmaps" href="#" target="_blank" class="inline-flex items-center gap-2 bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm px-5 py-3 rounded-xl shadow-sm transition min-h-[48px]">
+                            <i class="fa-solid fa-map-pin"></i>
+                            <span>📍 Buka Dalam Google Maps</span>
+                        </a>
+                        <a id="btn-waze" href="#" target="_blank" class="inline-flex items-center gap-2 bg-sky-500 hover:bg-sky-600 text-white font-bold text-sm px-5 py-3 rounded-xl shadow-sm transition min-h-[48px]">
+                            <i class="fa-brands fa-waze"></i>
+                            <span>🚗 Buka Dalam Waze</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Embed Google Maps Container (Section 15) -->
+                <div class="lg:col-span-7 bg-slate-100 rounded-2xl overflow-hidden shadow-md border border-slate-200">
+                    <!-- Standard Responsive Embed Google Map pointing to the new Setapak address -->
+                    <iframe 
+                        id="gmaps-iframe"
+                        src="https://maps.google.com/maps?q=340,%20Jalan%20Ayer%20Panas,%20Setapak,%2053100%20Kuala%20Lumpur&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                        class="w-full h-[300px] md:h-[450px]" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="borang-temujanji" class="py-16 bg-slate-900 text-white relative">
+        <div class="max-w-3xl mx-auto px-4 text-center">
+            <span class="text-brand-400 text-xs font-bold uppercase tracking-widest">Langkah Seterusnya</span>
+            <h2 class="text-3xl font-black text-white mt-2 mb-4">Tempah Pemeriksaan Awal RM20 Hari Ini</h2>
+            
+            <p class="text-slate-300 text-sm md:text-base leading-relaxed mb-8 max-w-2xl mx-auto">
+                Jika kereta anda mengalami <strong class="text-white">bunyi ketukan</strong>, <strong class="text-white">steering tidak stabil (membuang)</strong>, <strong class="text-white">tayar makan sebelah</strong>, atau <strong class="text-white">gegaran ketika membrek</strong>, dapatkan pemeriksaan awal sekarang untuk mengenal pasti punca kerosakan sebenar sebelum membazir menukar komponen yang tidak sepatutnya.
+            </p>
+
+            <!-- Appointment & Booking Form Generator Box -->
+            <div class="bg-workshop-card border border-slate-800 rounded-3xl p-6 md:p-8 text-left shadow-2xl">
+                <h3 class="font-bold text-lg text-white mb-6 flex items-center gap-2">
+                    <i class="fa-regular fa-calendar-check text-brand-400"></i>
+                    Isi Borang Tempahan Slot Bengkel:
+                </h3>
+
+                <form id="booking-form" onsubmit="submitBooking(event)" class="space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-400 mb-1.5 uppercase">Nama Penuh</label>
+                            <input type="text" id="cust-name" required placeholder="Contoh: Mohd Fahmi" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white focus:ring-2 focus:ring-brand-500 focus:outline-none transition h-[48px]">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-400 mb-1.5 uppercase">Model Kereta</label>
+                            <input type="text" id="cust-car" required placeholder="Contoh: Perodua Myvi 1.5 SE" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white focus:ring-2 focus:ring-brand-500 focus:outline-none transition h-[48px]">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-400 mb-1.5 uppercase">Pilih Simptom Kerosakan UTAMA</label>
+                        <select id="cust-symptom" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white focus:ring-2 focus:ring-brand-500 focus:outline-none transition h-[48px]">
+                            <option value="Bunyi ketukan kasar (tok-tok / kluk-kluk)">Bunyi ketukan kasar (tok-tok / kluk-kluk)</option>
+                            <option value="Steering membuang atau tidak stabil">Steering membuang atau tidak stabil</option>
+                            <option value="Gegaran ketika membrek">Gegaran ketika membrek</option>
+                            <option value="Tayar makan sebelah">Tayar makan sebelah</option>
+                            <option value="Kereta terasa melayang di lebuh raya">Kereta terasa melayang di lebuh raya</option>
+                            <option value="Lain-lain / Mahu pemeriksaan penuh">Lain-lain / Mahu pemeriksaan penuh</option>
+                        </select>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-400 mb-1.5 uppercase">Cadangan Tarikh</label>
+                            <input type="date" id="cust-date" required class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white focus:ring-2 focus:ring-brand-500 focus:outline-none transition h-[48px]">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-400 mb-1.5 uppercase">Sesi Pemeriksaan</label>
+                            <select id="cust-session" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white focus:ring-2 focus:ring-brand-500 focus:outline-none transition h-[48px]">
+                                <option value="Pagi (10:00 AM – 12:30 PM)">Sesi Pagi (10:00 AM – 12:30 PM)</option>
+                                <option value="Petang (2:00 PM – 5:00 PM)">Sesi Petang (2:00 PM – 5:00 PM)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-900/60 p-4 border border-slate-800 rounded-xl space-y-2 mt-4 text-xs text-slate-300">
+                        <p class="font-bold text-white text-sm mb-1">🎁 Pakej Pemeriksaan RM20 Termasuk:</p>
+                        <p>✓ Pemeriksaan fizikal komponen bushing, absorber, mounting & tierod secara terperinci.</p>
+                        <p>✓ Semakan ketat/longgar drive shaft & piring disc rotor brek.</p>
+                        <p>✓ Sebut harga bertulis dengan perincian kos pembaikan penuh sebelum sebarang kerja dijalankan.</p>
+                    </div>
+
+                    <button type="submit" class="w-full inline-flex items-center justify-center gap-3 bg-brand-600 hover:bg-brand-700 text-white font-bold py-4 px-6 rounded-xl shadow-lg transition-all text-base mt-2 min-h-[48px]">
+                        <i class="fa-solid fa-file-circle-check"></i>
+                        <span>Sahkan Tempahan & Hantar Ke WhatsApp</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-workshop-dark text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h4 class="font-bold text-white text-base mb-4">MHA Autoworks</h4>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        Kami merupakan bengkel pakar sistem suspensi, undercarriage, dan cakera brek (disc rotor) di Kuala Lumpur. Kami mengutamakan kualiti, ketelusan sebut harga, dan penjimatan bajet pelanggan.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-white text-base mb-4">Navigasi Pantas</h4>
+                    <div class="grid grid-cols-2 gap-2 text-xs">
+                        <a href="#kenapa-kami" class="hover:text-white transition">Kenapa Kami</a>
+                        <a href="#servis-kami" class="hover:text-white transition">Penyelesaian</a>
+                        <a href="#anggaran-harga" class="hover:text-white transition">Anggaran Harga</a>
+                        <a href="#lokasi" class="hover:text-white transition">Lokasi Kami</a>
+                        <a href="#borang-temujanji" class="hover:text-white transition">Sewa Slot</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold text-white text-base mb-4">Polisi Bengkel</h4>
+                    <ul class="text-xs space-y-2 text-slate-400">
+                        <li>• Tiada kos tersembunyi.</li>
+                        <li>• Caj Pemeriksaan RM20 dibayar semasa pendaftaran awal.</li>
+                        <li>• Keputusan menukar bahagian kenderaan adalah 100% hak milik pelanggan.</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-slate-800 text-center text-[11px] text-slate-500">
+                <p>&copy; 2026 MHA Autoworks. Hak Cipta Terpelihara. Dibina secara eksklusif untuk kemudahan pemilik kenderaan Malaysia.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- STICKY MOBILE FLOATING BAR WITH 48px TAP TARGETS -->
+    <div class="fixed bottom-0 inset-x-0 z-50 bg-white border-t border-slate-200 py-3 px-4 flex gap-3 md:hidden shadow-[0_-5px_15px_-5px_rgba(0,0,0,0.15)]">
+        <a id="sticky-location" href="#" target="_blank" class="flex-1 inline-flex items-center justify-center gap-2 bg-slate-800 hover:bg-slate-900 text-white font-bold text-xs py-3.5 px-2 rounded-xl text-center min-h-[48px]">
+            <i class="fa-solid fa-map-location-dot"></i>
+            <span>📍 Lokasi Bengkel</span>
+        </a>
+        <a id="sticky-whatsapp" href="#" class="flex-1 inline-flex items-center justify-center gap-2 bg-workshop-whatsapp hover:bg-green-600 text-white font-bold text-xs py-3.5 px-2 rounded-xl text-center min-h-[48px]">
+            <i class="fa-brands fa-whatsapp text-sm"></i>
+            <span>💬 WhatsApp Semakan Harga</span>
+        </a>
+    </div>
+
+    <script>
+        // Mandatori Database Harga (Section 12 & Accordions)
+        const pricingDb = {
+            proton_perodua: {
+                label: "Proton / Perodua",
+                services: [
+                    { id: "lower_arm_bush", label: "Lower Arm Bush", price: "RM300–RM360", note: "Harga termasuk upah pemasangan dan kerja press bush." },
+                    { id: "stab_bar_bush", label: "Stabilizer Bar Bush", price: "RM140–RM160", note: "Harga termasuk upah pemasangan." },
+                    { id: "stab_link", label: "Stabilizer Link", price: "RM160–RM180", note: "Harga termasuk upah pemasangan." },
+                    { id: "axle_bush", label: "Axle Bush", price: "RM400–RM460", note: "Harga termasuk upah pemasangan dan kerja press bush." },
+                    { id: "spring_seat", label: "Spring Seat", price: "RM120", note: "Harga termasuk upah pemasangan." },
+                    { id: "service_drive_shaft", label: "Service Drive Shaft (Sebelah)", price: "RM160 sebelah", note: "Harga termasuk upah pemasangan sebelah." },
+                    { id: "skim_disc", label: "Skim Disc Rotor (Sepasang)", price: "RM150–RM190", note: "Harga termasuk upah buka pasang dan skim disc menggunakan mesin khas." }
+                ]
+            },
+            toyota_honda: {
+                label: "Toyota / Honda / Nissan / Hyundai",
+                services: [
+                    { id: "lower_arm_bush", label: "Lower Arm Bush", price: "RM320–RM380", note: "Harga termasuk upah pemasangan dan kerja press bush." },
+                    { id: "stab_bar_bush", label: "Stabilizer Bar Bush", price: "RM160–RM180", note: "Harga termasuk upah pemasangan." },
+                    { id: "stab_link", label: "Stabilizer Link", price: "RM180–RM220", note: "Harga termasuk upah pemasangan." },
+                    { id: "axle_bush", label: "Axle Bush", price: "RM440–RM480", note: "Harga termasuk upah pemasangan dan kerja press bush." },
+                    { id: "spring_seat", label: "Spring Seat", price: "RM140", note: "Harga termasuk upah pemasangan." },
+                    { id: "service_drive_shaft", label: "Service Drive Shaft (Sebelah)", price: "RM160 sebelah", note: "Harga termasuk upah pemasangan sebelah." },
+                    { id: "skim_disc", label: "Skim Disc Rotor (Sepasang)", price: "RM150–RM190", note: "Harga termasuk upah buka pasang dan skim disc menggunakan mesin khas." }
+                ]
+            },
+            estima: {
+                label: "Estima",
+                services: [
+                    { id: "front_lower_arm_bush", label: "Front Lower Arm Bush (4 pcs)", price: "RM360–RM380", note: "Harga termasuk upah pemasangan bahagian depan." },
+                    { id: "front_stab_bar_bush", label: "Front Stabilizer Bar Bush (2 pcs)", price: "RM160", note: "Harga termasuk upah pemasangan bahagian depan." },
+                    { id: "front_stab_link", label: "Front Stabilizer Link (2 pcs)", price: "RM220", note: "Harga termasuk upah pautan stabilizer bahagian depan." },
+                    { id: "front_service_drive_shaft", label: "Front Service Drive Shaft", price: "RM330", note: "Harga termasuk upah pemasangan bahagian depan." },
+                    { id: "front_service_absorber", label: "Service Absorber Depan (Sepasang)", price: "RM200 sepasang", note: "Harga termasuk upah pemasangan bahagian depan." },
+                    { id: "rear_axle_bush", label: "Rear Axle Bush (2 pcs)", price: "RM540", note: "Harga termasuk upah pemasangan bahagian belakang." },
+                    { id: "rear_spring_seat", label: "Rear Spring Seat (4 pcs)", price: "RM140", note: "Harga termasuk upah pemasangan bahagian belakang." },
+                    { id: "skim_disc", label: "Skim Disc Rotor (Sepasang)", price: "RM150–RM190", note: "Harga termasuk upah buka pasang dan skim disc menggunakan mesin khas." }
+                ]
+            },
+            vellfire: {
+                label: "Vellfire",
+                services: [
+                    { id: "front_lower_arm_bush", label: "Front Lower Arm Bush (4 pcs)", price: "RM380–RM420", note: "Harga termasuk upah pemasangan bahagian depan." },
+                    { id: "front_stab_bar_bush", label: "Front Stabilizer Bar Bush (2 pcs)", price: "RM180", note: "Harga termasuk upah pemasangan bahagian depan." },
+                    { id: "front_stab_link", label: "Front Stabilizer Link (2 pcs)", price: "RM220", note: "Harga termasuk upah pemasangan bahagian depan." },
+                    { id: "front_subframe_bush", label: "Subframe Bush (Front Main Part - 8 pcs)", price: "RM590", note: "Harga termasuk upah pemasangan penuh subframe bush." },
+                    { id: "front_service_absorber", label: "Service Absorber Depan (Sepasang)", price: "RM200 sepasang", note: "Harga termasuk upah pemasangan bahagian depan." },
+                    { id: "rear_upper_arm_bush", label: "Rear Upper Arm Bush (4 pcs)", price: "RM320", note: "Harga termasuk upah pemasangan bahagian belakang." },
+                    { id: "rear_lower_arm_bush", label: "Rear Lower Arm Bush (2 pcs)", price: "RM250", note: "Harga termasuk upah pemasangan bahagian belakang." },
+                    { id: "rear_short_arm_bush", label: "Rear Short Arm Bush (2 pcs)", price: "RM250", note: "Harga termasuk upah pemasangan bahagian belakang." },
+                    { id: "rear_trailing_arm_bush", label: "Rear Trailing Arm Bush (2 pcs)", price: "RM390", note: "Harga termasuk upah pemasangan bahagian belakang." },
+                    { id: "rear_knuckle_bush", label: "Rear Knuckle Bush (4 pcs)", price: "RM380", note: "Harga termasuk upah pemasangan bahagian belakang." },
+                    { id: "rear_stab_bar_bush", label: "Rear Stabilizer Bar Bush (2 pcs)", price: "RM180", note: "Harga termasuk upah pemasangan bahagian belakang." },
+                    { id: "rear_stab_link", label: "Rear Stabilizer Link (2 pcs)", price: "RM220", note: "Harga termasuk upah pemasangan bahagian belakang." },
+                    { id: "skim_disc", label: "Skim Disc Rotor (Sepasang)", price: "RM150–RM190", note: "Harga termasuk upah buka pasang dan skim disc menggunakan mesin khas." }
+                ]
+            },
+            vw: {
+                label: "Volkswagen (VW)",
+                services: [
+                    { id: "lower_arm_bush", label: "Lower Arm Bush (4 pcs)", price: "RM380", note: "Harga termasuk upah pemasangan dan kerja press bush." },
+                    { id: "stab_bar_bush", label: "Stabilizer Bar Bush (2 pcs)", price: "RM280", note: "Harga termasuk upah pemasangan." },
+                    { id: "stab_link", label: "Stabilizer Link (2 pcs)", price: "RM260", note: "Harga termasuk upah pemasangan." },
+                    { id: "service_absorber", label: "Service Absorber (Sepasang)", price: "RM240 sepasang", note: "Harga termasuk upah pemasangan dan service bahagian absorber." },
+                    { id: "service_drive_shaft", label: "Service Drive Shaft (Sebatang)", price: "RM280 sebatang", note: "Harga termasuk upah pemasangan. Nota tambahan: Bahagian belakang perlu diperiksa terlebih dahulu." },
+                    { id: "skim_disc", label: "Skim Disc Rotor (Sepasang)", price: "RM150–RM190", note: "Harga termasuk upah buka pasang dan skim disc menggunakan mesin khas." }
+                ]
+            },
+            four_by_four: {
+                label: "4x4",
+                services: [
+                    { id: "front_lower_arm_bush", label: "Front Lower Arm Bush (4 pcs)", price: "RM420–RM480", note: "Harga termasuk upah pemasangan bahagian depan." },
+                    { id: "front_upper_arm_bush", label: "Front Upper Arm Bush (4 pcs)", price: "RM320–RM360", note: "Harga termasuk upah pembaikan bahagian depan." },
+                    { id: "front_stab_bar_bush", label: "Front Stabilizer Bar Bush (2 pcs)", price: "RM160", note: "Harga termasuk upah pemasangan bahagian depan." },
+                    { id: "front_stab_link", label: "Front Stabilizer Link (2 pcs)", price: "RM220", note: "Harga termasuk upah pemasangan bahagian depan." },
+                    { id: "rear_spring_leaf_bush", label: "Rear Spring Leaf Bush (10 pcs)", price: "RM400–RM460", note: "Harga termasuk upah pemasangan spring leaf belakang." },
+                    { id: "skim_disc", label: "Skim Disc Rotor (Sepasang)", price: "RM150–RM190", note: "Harga termasuk upah buka pasang dan skim disc menggunakan mesin khas." }
+                ]
+            }
+        };
+
+        // Estimator active state tracker
+        let currentSelectedVehicle = "proton_perodua";
+
+        // Initialize Dynamic Config into UI
+        document.addEventListener("DOMContentLoaded", () => {
+            // Update static textual contents dynamically from setup object
+            document.getElementById("ws-address").innerText = workshopInfo.address;
+            document.getElementById("ws-phone").innerText = "019-410 3062 / +" + workshopInfo.phone;
+            
+            // Setup Links
+            document.getElementById("btn-gmaps").href = workshopInfo.googleMapsUrl;
+            document.getElementById("btn-waze").href = workshopInfo.wazeUrl;
+            document.getElementById("sticky-location").href = workshopInfo.googleMapsUrl;
+            
+            // Mobile bottom bar link dynamic text trigger
+            document.getElementById("sticky-whatsapp").addEventListener("click", (e) => {
+                e.preventDefault();
+                sendEstimatorWhatsAppNew();
+            });
+
+            // Setup date today
+            const today = new Date().toISOString().split('T')[0];
+            document.getElementById("cust-date").min = today;
+
+            // Load Estimator State
+            selectEstimatorVehicle('proton_perodua');
+        });
+
+        // 3-Step Estimator Controller
+        function selectEstimatorVehicle(vehicleId) {
+            currentSelectedVehicle = vehicleId;
+
+            // Toggle active classes on Step 1 Buttons
+            const buttons = document.querySelectorAll(".estimator-btn");
+            buttons.forEach(btn => {
+                btn.classList.remove("border-brand-600", "bg-brand-50/70", "text-brand-900");
+                btn.classList.add("border-slate-200", "bg-white", "text-slate-700");
+            });
+
+            const activeBtn = document.getElementById(`est-btn-${vehicleId}`);
+            if (activeBtn) {
+                activeBtn.classList.remove("border-slate-200", "bg-white", "text-slate-700");
+                activeBtn.classList.add("border-brand-600", "bg-brand-50/70", "text-brand-900");
+            }
+
+            // Populate Step 2 Dropdown automatically
+            const serviceSelect = document.getElementById("estimator-service-select");
+            serviceSelect.innerHTML = "";
+
+            const targetData = pricingDb[vehicleId];
+            targetData.services.forEach(serv => {
+                const opt = document.createElement("option");
+                opt.value = serv.id;
+                opt.innerText = serv.label;
+                serviceSelect.appendChild(opt);
+            });
+
+            // Recalculate price output
+            calculatePriceNew();
+        }
+
+        function calculatePriceNew() {
+            const serviceSelect = document.getElementById("estimator-service-select");
+            const selectedServiceId = serviceSelect.value;
+
+            const vehicleData = pricingDb[currentSelectedVehicle];
+            const serviceData = vehicleData.services.find(s => s.id === selectedServiceId);
+
+            if (serviceData) {
+                document.getElementById("new-price-display").innerText = serviceData.price;
+                document.getElementById("new-service-title-display").innerText = `${vehicleData.label} — ${serviceData.label}`;
+                document.getElementById("new-price-desc-display").innerText = `${serviceData.note} Pemeriksaan Awal RM20 diperlukan untuk pengesahan kerosakan fizikal yang tepat di bengkel kami.`;
+            }
+        }
+
+        // WhatsApp action from new Estimator Card with required template
+        function sendEstimatorWhatsAppNew() {
+            const serviceSelect = document.getElementById("estimator-service-select");
+            const selectedServiceId = serviceSelect.value;
+            
+            const vehicleLabel = pricingDb[currentSelectedVehicle].label;
+            const serviceData = pricingDb[currentSelectedVehicle].services.find(s => s.id === selectedServiceId);
+
+            const text = `Hello MHA Autoworks,\n\nSaya ingin semak anggaran harga.\n\nKenderaan: ${vehicleLabel}\nServis: ${serviceData.label}\nAnggaran: ${serviceData.price}\n\nBoleh saya buat pemeriksaan awal RM20?`;
+            
+            const encodedText = encodeURIComponent(text);
+            window.open(`https://wa.me/${workshopInfo.phone}?text=${encodedText}`, '_blank');
+        }
+
+        // Modern Accordion Utility
+        function toggleNewAccordion(accId) {
+            const accordion = document.getElementById(accId);
+            const icon = document.getElementById(`icon-${accId}`);
+            
+            // Check if active
+            const isActive = accordion.classList.contains("active");
+            
+            // Close all accordions first (Optional, for clean UI experience)
+            const allContents = document.querySelectorAll(".accordion-content");
+            allContents.forEach(content => {
+                content.classList.remove("active");
+            });
+            const allIcons = document.querySelectorAll("[id^='icon-acc-']");
+            allIcons.forEach(ic => {
+                ic.classList.remove("rotate-180");
+            });
+
+            if (!isActive) {
+                accordion.classList.add("active");
+                icon.classList.add("rotate-180");
+            }
+        }
+
+        // WhatsApp direct symptom consult (Trust Section)
+        function sendSymptomWhatsApp() {
+            const text = `Hi Pakar MHA Autoworks, saya menghadapi masalah pada bahagian suspension/undercarriage kereta. \n\nBoleh bantu berikan cadangan awal jika saya beritahu simptom-simptom kereta saya?`;
+            const encodedText = encodeURIComponent(text);
+            window.open(`https://wa.me/${workshopInfo.phone}?text=${encodedText}`, '_blank');
+        }
+
+        // Submission form logic
+        function submitBooking(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById("cust-name").value;
+            const car = document.getElementById("cust-car").value;
+            const symptom = document.getElementById("cust-symptom").value;
+            const dateVal = document.getElementById("cust-date").value;
+            const session = document.getElementById("cust-session").value;
+
+            // Formatted date
+            const formattedDate = new Date(dateVal).toLocaleDateString('ms-MY', {
+                weekday: 'long', 
+                year: 'numeric', 
+                month: 'long', 
+                day: 'numeric'
+            });
+
+            const text = `Hi MHA Autoworks, saya ingin menempah slot Pemeriksaan Awal RM20.\n\nBerikut adalah maklumat saya:\n\n👤 *Nama:* ${name}\n🚗 *Model Kereta:* ${car}\n⚠️ *Simptom Utama:* ${symptom}\n📅 *Tarikh Cadangan:* ${formattedDate}\n⏰ *Sesi Pilihan:* ${session}\n\nSila sahkan slot saya. Terima kasih!`;
+            
+            const encodedText = encodeURIComponent(text);
+            window.open(`https://wa.me/${workshopInfo.phone}?text=${encodedText}`, '_blank');
+        }
+    </script>
+</body>
+</html>
